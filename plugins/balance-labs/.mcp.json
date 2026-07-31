@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "balance-labs": {
+      "type": "http",
+      "url": "https://balancelabs.app/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "balance-labs",
+  "version": "1.0.0",
+  "description": "Connect Codex to Balance Labs for stock research, screening, portfolio insights, strategy discovery, and plan-gated trading tools.",
+  "author": {
+    "name": "Balance Labs",
+    "url": "https://balancelabs.app"
+  },
+  "homepage": "https://balancelabs.app/app/mcp-keys",
+  "repository": "https://github.com/TerissilinRPA/Balancelabs-MCP",
+  "keywords": [
+    "stocks",
+    "research",
+    "portfolio",
+    "screener",
+    "backtesting",
+    "trading",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Balance Labs",
+    "shortDescription": "AI stock research, screening, and trading tools.",
+    "longDescription": "Connect to Balance Labs through its hosted MCP server. Scan and research stocks, inspect portfolios, explore backtested strategies, and access plan-gated trading tools using your Balance Labs account.",
+    "developerName": "Balance Labs",
+    "category": "Finance",
+    "capabilities": [
+      "Stock research",
+      "Market screening",
+      "Portfolio insights",
+      "Strategy discovery",
+      "Trading"
+    ],
+    "websiteURL": "https://balancelabs.app",
+    "defaultPrompt": [
+      "Scan US stocks for the strongest current setups.",
+      "Research AAPL and summarize its fundamentals and signals.",
+      "Review my portfolio and flag concentration risks."
+    ],
+    "brandColor": "#EBC95C",
+    "composerIcon": "./assets/favicon-48x48.png",
+    "logo": "./assets/favicon.png",
+    "logoDark": "./assets/favicon.png"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "balance-labs",
+  "interface": {
+    "displayName": "Balance Labs"
+  },
+  "plugins": [
+    {
+      "name": "balance-labs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/balance-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}
